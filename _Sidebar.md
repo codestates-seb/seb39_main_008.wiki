@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary>📁 Etc..</summary>
+<summary>📁 기획/설계</summary>
 <ul>
 <li><a href="https://delicious-slipper-af1.notion.site/834c63131a044132a7966c9afc66adc2">사용자 요구사항 명세서</a></li>
 <li>화면 명세서</li>
