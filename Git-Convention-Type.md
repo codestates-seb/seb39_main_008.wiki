@@ -15,16 +15,18 @@
 ### Header type
 type은 해당 커밋의 성격을 나타내며 아래 중 하나여야 합니다
 
-- Feat : 새로운 기능에 대한 커밋
-- Fix : 버그 수정에 대한 커밋
-- Comment : 주석 추가, 수정, 삭제
-- Chore : 그 외 자잘한 수정에 대한 커밋
-- Ci : CI관련 설정 수정에 대한 커밋
-- Docs : 문서 수정에 대한 커밋
-- Style : 코드 스타일 혹은 포맷 등에 관한 커밋
-- Refactor :  코드 리팩토링에 대한 커밋
-- Remove : 파일 이동 및 삭제에 대한 커밋 
-- Test : 테스트 코드 수정에 대한 커밋
-- Package : package 변경 사항 
-- Build : 빌드 관련 파일 수정에 대한 커밋
-- Deploy : 배포
+|Type|설명|
+|:---|:-------------|
+| Feat | 새로운 기능|
+| Fix | 버그 수정|
+| Comment | 주석 추가, 수정, 삭제|
+| Ci | CI관련 설정 수정|
+| Docs | 문서 수정|
+| Chore | 그 외 자잘한 수정|
+| Style | 코드 스타일 혹은 포맷 등|
+| Refactor |코드 리팩토링|
+| Remove | 파일 이동 및 삭제|
+| Test | 테스트 코드 수정|
+| Package| package 변경 사항 |
+| Build | 빌드 관련 파일 수정 |
+| Deploy | 배포|
