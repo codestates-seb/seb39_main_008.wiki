@@ -3,8 +3,8 @@
 
 <h1>📣규칙</h1>
 <ul>
-<li>Team Rule</li>
-<li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/%08Git-Convention-Type">Commit Convention</li>
+<li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/Team-Rule"> Team Rule</a></li>
+<li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/%08Git-Convention-Type">Commit Convention</a></li>
 <li>Branch Naming</li>
 </ul>
 
