@@ -1,0 +1,27 @@
+
+<h1><a href='https://github.com/codestates-seb/seb39_main_008/wiki#-were-8it'>🏠 Home</a></h1>
+
+<h1>📣규칙</h1>
+<ul>
+<li>Team Rule</li>
+<li><a href="https://github.com/codestates-seb/seb39_pre_008/wiki/%08Git-Convention-Type">Commit Convention</li>
+<li>Branch Naming</li>
+</ul>
+
+<h1>📑 문서</h1>
+<details>
+<summary>📖 회의록</summary>
+<ul>
+<li><a href="https://delicious-slipper-af1.notion.site/1-1e5421f375184410beb205343b2ada63">1주차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>📁 Etc..</summary>
+<ul>
+<li><a href="https://delicious-slipper-af1.notion.site/834c63131a044132a7966c9afc66adc2">사용자 요구사항 명세서</a></li>
+<li>화면 명세서</li>
+<li>테이블 명세서</li>
+<li>API 명세서</li>
+</ul>
+</details>
