@@ -5,7 +5,7 @@
 <ul>
 <li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/Team-Rule"> Team Rule</a></li>
 <li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/%08Git-Convention-Type">Commit Convention</a></li>
-<li>Branch Naming</li>
+<li><a href="https://github.com/codestates-seb/seb39_main_008/wiki/Branch-naming">Branch Naming</a></li>
 </ul>
 
 <h1>📑 문서</h1>
